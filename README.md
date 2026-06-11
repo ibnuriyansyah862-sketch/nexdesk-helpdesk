@@ -98,3 +98,7 @@ php artisan serve
 ## Author
 
 Ibnu Riyansyah
+=======
+# nexdesk-helpdesk
+A web-based helpdesk and ticket management system built with Laravel, designed to streamline issue reporting, ticket tracking, and communication between users and support staff.
+>>>>>>> 30e866221ec140b33d16328329dbdeaaa6823ca1
